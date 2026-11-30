@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="素材管理如何访问、使用、存储和传输 Google Drive 数据，以及如何撤销授权和清理记录。">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>隐私政策｜素材管理</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><a class="brand" href="index.html"><span aria-hidden="true">材</span>素材管理</a><nav aria-label="主导航"><a href="index.html">应用首页</a><a href="privacy.html" aria-current="page">隐私政策</a><a href="terms.html">使用条款</a></nav></header>
+<main id="main">
+<article class="document"><p class="eyebrow">PRIVACY</p><h1>隐私政策</h1><p class="date">生效及最近更新日期：2026 年 11 月 30 日</p>
+<p class="callout">「素材管理」是维护者个人使用的 Google Drive 素材管理与文件传输工具。本政策适用于该工具调用 rclone 的工作流，以及这个公开的静态说明网站。网站不提供公众账号注册或文件托管。</p>
+<h2>访问哪些数据，以及用途</h2>
+<p>工具通过 Google OAuth 授权访问 Google Drive，以完成使用者指定的目录查看、目标文件夹创建、文件或文件夹上传、下载及完整性校验。为此，工具可能处理文件名、文件或文件夹 ID、路径、类型、大小、修改时间、校验值，以及选定文件的实际内容。</p>
+<p>所请求的 Drive 权限可能覆盖授权账号的 Drive 文件，并包含查看、创建、编辑及删除的权限；实际操作仍限于使用者明确指定的任务，目前主要流程为列目录、创建目标文件夹、上传、下载和校验。工具不会读取 Google 账号密码，也不请求 Gmail、通讯录或日历数据。浏览本站不触发 Drive 授权。</p>
+<h2>数据如何处理与存储</h2>
+<ul><li>Google Drive 文件保存在使用者的 Google 账号中。上传和下载会在使用者选定的本机或云端执行环境与 Google Drive 之间传输文件。</li><li>下载副本、临时文件、校验清单和运行日志保存在执行环境中。日志可能包含文件名、路径、ID、传输大小、时间、进度及错误信息；上传成功不会自动删除源文件。</li><li>OAuth 访问令牌、刷新令牌和客户端配置保存在使用者控制的运行环境中，用于授权 Google API 请求；这些配置不应提交到公开仓库或通过本网站提供。</li><li>本机执行与云端执行的数据位置不同。使用者选择云端 Codex 时，相关指令、执行日志及必要文件信息可能由所选 Codex 服务处理；任务需要的文件也可能在该云端环境中暂存。保留期限及服务方处理方式同时受所选服务政策和账号设置约束。</li></ul>
+<h2>数据使用与向其他服务的传输</h2>
+<p>数据仅用于使用者要求的素材管理、传输、故障排查和完整性校验。默认传输流程不对素材内容做模型分析，也不主动将文件提交给训练服务。本工具不出售用户数据，不提供广告画像，不以 Google Drive 数据训练通用人工智能模型。</p>
+<p>为完成任务，Google 接收必要的 API 请求和传输文件；如使用者选择 Codex 或云端执行，相应服务提供方也可能处理运行所需的数据。除使用者指定的服务或依法必须披露的情况外，工具不主动向其他第三方披露数据。进一步的内容分析或向其他服务传输需由使用者另行明确授权，并符合相应数据使用限制。</p>
+<p>本工具对通过 Google API 获得的信息的使用和向其他应用的转移，将遵守 <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>，包括其 Limited Use 要求。使用者应为所选 Codex 和云端服务设置与这些限制相符的数据控制。</p>
+<h2>保留、删除与撤销授权</h2>
+<p>Drive 中的数据由使用者管理，按其账号和 Google 的规则保留。本机或云端的副本、配置和日志保留到使用者主动清理，或所选平台的保留策略到期。清理时应同时检查源目录、下载目录、临时目录、日志和备份。</p>
+<p>使用者可随时在 <a href="https://myaccount.google.com/connections">Google 账号的第三方连接设置</a>中撤销授权，并删除运行环境中的 OAuth 配置。撤销授权会限制后续访问，但不会自动删除已经下载的文件、云端副本或历史日志。</p>
+<h2>这个静态网站如何处理数据</h2>
+<p>本站由 GitHub Pages 托管，不使用应用自己的统计脚本、广告、表单、Cookie 或浏览器本地存储，不接收 Drive 文件或 OAuth 凭据。托管服务可能按其政策处理 IP 地址等基础访问日志，详情见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。Google、Codex 与云端执行服务的处理还受各自适用政策约束。</p>
+<h2>政策更新与联系</h2>
+<p>数据处理方式变化时会更新本页；涉及新增 Google 数据用途或权限时，应在执行前重新告知并取得相应授权。问题可通过<a href="https://github.com/prefog/prefog.github.io/issues">站点仓库 Issues</a>联系维护者。请勿在公开 Issue 中提交私人文件、账号令牌、密码或其他敏感信息。</p>
+</article>
+</main>
+<footer><span>素材管理 · 个人使用的文件传输工具</span><span><a href="privacy.html">隐私政策</a> · <a href="terms.html">使用条款</a> · <a href="https://github.com/prefog/prefog.github.io/issues">联系维护者</a></span></footer>
+</body>
+</html>
